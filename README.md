@@ -1,22 +1,67 @@
-# Soroban Project
+# Event Ticket Token
 
-## Project Structure
+## Problem
 
-This repository uses the recommended structure for a Soroban project:
+Traditional event tickets can be duplicated, resold fraudulently, or reused, making ticket verification difficult for organizers.
 
-```text
-.
-├── contracts
-│   └── hello_world
-│       ├── src
-│       │   ├── lib.rs
-│       │   └── test.rs
-│       └── Cargo.toml
-├── Cargo.toml
-└── README.md
-```
+## Solution
 
-- New Soroban contracts can be put in `contracts`, each in their own directory. There is already a `hello_world` contract in there to get you started.
-- If you initialized this project with any other example contracts via `--with-example`, those contracts will be in the `contracts` directory as well.
-- Contracts should have their own `Cargo.toml` files that rely on the top-level `Cargo.toml` workspace for their dependencies.
-- Frontend libraries can be added to the top-level directory as well. If you initialized this project with a frontend template via `--frontend-template` you will have those files already included.
+We built a blockchain-based Event Ticket Token on Stellar Soroban that allows organizers to issue, transfer, verify, and revoke digital tickets securely.
+
+## Why Stellar
+
+Stellar provides low transaction fees, fast settlement, and Soroban smart contracts, making digital ticket management efficient and affordable.
+
+## Target User
+
+Event organizers, conference hosts, universities, concert managers, and attendees who need secure digital ticketing.
+
+## Live Demo
+
+* Network: Stellar Testnet
+
+* Contract ID: `YOUR_CONTRACT_ID`
+
+* Transaction: `YOUR_DEPLOY_TRANSACTION_URL`
+
+## How to Run
+
+1. Clone repository:
+   git clone https://github.com/yourname/event-ticket-token.git
+
+2. Open the project in Soroban Studio or a local Rust environment.
+
+3. Build contract:
+   stellar contract build
+
+4. Deploy contract to Stellar Testnet.
+
+5. Test the following functions:
+
+   * mint()
+   * get_ticket()
+   * transfer()
+   * use_ticket()
+   * clawback()
+
+## Tech Stack
+
+* Smart Contract: Rust / Soroban SDK v25
+* Wallet: Freighter
+* Network: Stellar Testnet
+* Development Environment: Soroban Studio
+
+## Features
+
+* Create NFT-style event tickets
+* Transfer ticket ownership
+* Check-in verification
+* Fraud prevention through clawback
+* On-chain ticket records
+
+## Team
+
+* [Your Name]
+* [University]
+* [Year]
+* [Email]
