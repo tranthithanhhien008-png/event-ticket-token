@@ -20,7 +20,7 @@ Event organizers, conference hosts, universities, concert managers, and attendee
 
 * Network: Stellar Testnet
 
-* Contract ID: `YOUR_CONTRACT_ID`
+* Contract ID: `CAAUZX5VWKFAWMDEM3CN6FIGSPJYI36GGT77A2A6QMJAQIDLWMQ75BHL`
 
 * Transaction: `YOUR_DEPLOY_TRANSACTION_URL`
 
